@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Shul Gabbai",
+  "description": "Sephardic synagogue zmanim for Staten Island, offline high-contrast Shabbat mode, announcements board, and gabbai aliyot & pledge ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

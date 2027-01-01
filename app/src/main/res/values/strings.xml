@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Pocket Shul</string>
+    <string name="app_full_title">Pocket Shul Gabbai</string>
+    <string name="shul_location_default">Staten Island, NY</string>
+</resources>
