@@ -6,4 +6,5 @@
     <string name="widget_candles_about">Countdown to candle lighting, then to the end of Shabbat</string>
     <string name="widget_shabbat">Shabbat times</string>
     <string name="widget_shabbat_about">Parasha, candle lighting, prayers and the end of Shabbat</string>
+    <string name="widget_sample_time" translatable="false">18:42</string>
 </resources>
