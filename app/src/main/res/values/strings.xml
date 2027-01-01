@@ -1,5 +1,9 @@
 <resources>
-    <string name="app_name">Pocket Shul</string>
-    <string name="app_full_title">Pocket Shul Gabbai</string>
-    <string name="shul_location_default">Staten Island, NY</string>
+    <string name="app_name">Shul Gabbai</string>
+    <string name="widget_next">Next prayer</string>
+    <string name="widget_next_about">The next prayer, counting down</string>
+    <string name="widget_candles">Candle lighting</string>
+    <string name="widget_candles_about">Countdown to candle lighting, then to the end of Shabbat</string>
+    <string name="widget_shabbat">Shabbat times</string>
+    <string name="widget_shabbat_about">Parasha, candle lighting, prayers and the end of Shabbat</string>
 </resources>

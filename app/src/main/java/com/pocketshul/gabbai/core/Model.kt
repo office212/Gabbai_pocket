@@ -1,5 +1,9 @@
 package com.pocketshul.gabbai.core
 
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.PrimaryKey
 import kotlinx.serialization.Serializable
 import java.time.ZoneId
 import java.time.ZoneOffset
@@ -8,8 +12,9 @@ enum class PlaceSource { GPS, CITY, MAP, MANUAL }
 
 /** A saved location. Everything the calendar needs is stored here, so no lookup is needed later. */
 @Serializable
+@Entity(tableName = "places")
 data class Place(
-    val id: Long = 0,
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val name: String,
     val nameHe: String = "",
     val latitude: Double,
@@ -153,8 +158,13 @@ object Days {
 }
 
 @Serializable
+@Entity(
+    tableName = "prayer_rules",
+    foreignKeys = [ForeignKey(Place::class, ["id"], ["placeId"], onDelete = ForeignKey.CASCADE)],
+    indices = [Index("placeId")],
+)
 data class PrayerRule(
-    val id: Long = 0,
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val placeId: Long,
     val service: Service,
     val label: String = "",
@@ -168,4 +178,9 @@ data class PrayerRule(
 
 /** A change to one rule for the single week beginning on Sunday [weekStart]. Null [minuteOfDay] cancels the prayer. */
 @Serializable
+@Entity(
+    tableName = "prayer_overrides",
+    primaryKeys = ["ruleId", "weekStart"],
+    foreignKeys = [ForeignKey(PrayerRule::class, ["id"], ["ruleId"], onDelete = ForeignKey.CASCADE)],
+)
 data class PrayerOverride(val ruleId: Long, val weekStart: Long, val minuteOfDay: Int?)

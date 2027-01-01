@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">גבאי כיס</string>
+    <string name="widget_next">התפילה הבאה</string>
+    <string name="widget_next_about">התפילה הבאה עם ספירה לאחור</string>
+    <string name="widget_candles">הדלקת נרות</string>
+    <string name="widget_candles_about">ספירה לאחור להדלקת נרות, ואחר כך לצאת השבת</string>
+    <string name="widget_shabbat">זמני שבת</string>
+    <string name="widget_shabbat_about">פרשה, הדלקת נרות, תפילות וצאת השבת</string>
+</resources>
