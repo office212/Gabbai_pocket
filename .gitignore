@@ -17,3 +17,7 @@ local.properties
 .env
 debug.keystore
 .android-preview/
+*.jks
+*.keystore
+!gradle/wrapper/gradle-wrapper.jar
+__pycache__/

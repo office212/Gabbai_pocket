@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="800" android:viewportHeight="800">
+    <group android:translateX="-112" android:translateY="-75">
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="21" android:strokeLineJoin="miter"
+            android:pathData="M265,843 L265,632 Q265,597 297,583 A239,239 0 1 1 727,583 Q759,597 759,632 L759,843 Z" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="8" android:strokeLineJoin="miter"
+            android:pathData="M463,120 H561 V218 H463 Z M512,99 L582,169 L512,239 L442,169 Z" />
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+            android:pathData="M353,646 C345,672 313,705 313,738 C313,765 333,780 353,780 C373,780 393,765 393,738 C393,705 361,672 353,646 Z M353,708 C349,722 332,738 332,757 C332,772 342,780 353,780 C364,780 374,772 374,757 C374,738 357,722 353,708 Z M339,797 L367,787 V833 H339 Z" />
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+            android:pathData="M671,646 C663,672 631,705 631,738 C631,765 651,780 671,780 C691,780 711,765 711,738 C711,705 679,672 671,646 Z M671,708 C667,722 650,738 650,757 C650,772 660,780 671,780 C682,780 692,772 692,757 C692,738 675,722 671,708 Z M657,797 L685,787 V833 H657 Z" />
+    </group>
+</vector>
