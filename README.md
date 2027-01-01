@@ -75,10 +75,11 @@ Every push is tested and linted, and its debug APK can be downloaded from the ru
 
 ### Releases
 
+Push a tag such as `v2.0.0`, or run the *Release* workflow by hand with a tag name. The debug APK appears under *Releases* for direct download. To publish a signed APK and app bundle as well:
+
 1. Make an upload key once and keep it safe; without it, installed apps can never be updated:
    `keytool -genkeypair -keystore release.jks -alias upload -keyalg RSA -keysize 4096 -validity 10000`
 2. Add the repository secrets `RELEASE_KEYSTORE_BASE64`, `RELEASE_STORE_PASSWORD` and `RELEASE_KEY_PASSWORD`, and `RELEASE_KEY_ALIAS` if the alias is not `upload`.
-3. Push a tag such as `v2.0.0`. The signed APK and app bundle appear under *Releases*.
 
 ## Licence
 
