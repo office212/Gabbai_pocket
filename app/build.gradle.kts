@@ -58,7 +58,15 @@ android {
     compose = true
     buildConfig = true
   }
-  testOptions { unitTests { isIncludeAndroidResources = true } }
+  testOptions {
+    unitTests {
+      isIncludeAndroidResources = true
+      all {
+        it.maxParallelForks = (Runtime.getRuntime().availableProcessors() / 2).coerceIn(1, 3)
+        it.maxHeapSize = "2g"
+      }
+    }
+  }
   lint {
     abortOnError = true
     checkReleaseBuilds = false
